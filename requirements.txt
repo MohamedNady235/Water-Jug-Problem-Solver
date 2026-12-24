@@ -1,0 +1,4 @@
+# No third-party packages: this project uses the Python standard library only
+# (tkinter for the GUI, collections, heapq, itertools, math).
+# Requires Python 3.10 or newer with tkinter, which ships with the standard
+# installer on Windows and macOS. On Debian/Ubuntu: sudo apt install python3-tk
